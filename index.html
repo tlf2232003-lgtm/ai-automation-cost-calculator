@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make vs n8n Cost Calculator (2026) — Real 2-Year Pricing</title>
+  <meta name="description" content="Compare Make.com, n8n Cloud, and self-hosted Hostinger VPS costs for your exact workflow volume. Includes Year-2 VPS renewals and Make tier jumps.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Make vs n8n Cost Calculator (2026) — Real 2-Year Pricing">
+  <meta property="og:description" content="Compare Make.com, n8n Cloud, and self-hosted Hostinger VPS costs with Year-2 renewals, Make tier jumps, and polling schedule tax.">
+  <meta property="og:image" content="./assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Do Your Automations Actually Cost? (2026 Calculator)">
+  <meta name="twitter:description" content="Compare Make, n8n Cloud, and self-hosted n8n VPS with Year-2 renewal pricing and idle polling tax.">
+  <meta name="twitter:image" content="./assets/og-image.png">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "FlowBill — Make vs n8n Cost Calculator",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why do Make and n8n charge differently?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Make bills per credit (roughly 1 module action), so a 5-step workflow running 10,000 times uses ~50,000 credits. n8n Cloud bills per full workflow execution regardless of how many steps it has."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does self-hosted n8n have an execution limit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The self-hosted n8n Community Edition has no per-execution fee — you only pay for your VPS (e.g., Hostinger VM 1 at $4.99/mo intro, renewing at $9.99/mo)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why show Year-2 pricing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Introductory VPS deals usually require a 24-month prepay and renew higher afterward. Showing both Year 1 and Year 2 gives you the honest break-even number."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./"><span class="brand-dot"></span>FlowBill</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a class="active" href="./">Calculator</a>
+        <a href="./make-vs-n8n-cost/">Make vs n8n Cost</a>
+        <a href="./self-host-n8n-cost/">Self-Host n8n Cost</a>
+        <a href="./make-50k-operations-cost/">Make 50k Cost</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Verified December 2026 Pricing</span>
+      <h1>What Do Your Automations Actually Cost?</h1>
+      <p class="lead">Slide your monthly runs and average steps per workflow to compare Make, n8n Cloud, and self-hosted n8n — with Year-2 renewal prices and polling schedule tax included.</p>
+    </section>
+
+    <section class="calc-shell" data-automation-calculator data-root="./" data-default-runs="10000" data-default-steps="5"></section>
+
+    <section class="content-section">
+      <h2>2026 Pricing Reference Table (Annualized Monthly Rate)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>Billing Unit</th>
+              <th>Verified Annual Tiers (Dec 2026)</th>
+              <th>Hidden Cost to Watch</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Make (Core)</strong></td>
+              <td>1 step ≈ 1 credit</td>
+              <td>10k $12 · 20k $21 · 40k $38 · 80k $72 · 150k $129/mo</td>
+              <td>Hard tier jumps (41k credits jumps from $38 to $72/mo)</td>
+            </tr>
+            <tr>
+              <td><strong>n8n Cloud</strong></td>
+              <td>1 workflow run = 1 execution</td>
+              <td>Starter 2.5k $20 · Pro 10k $50 · Pro 50k $120/mo</td>
+              <td>5-min polling burns 8,640 runs/mo; Pro caps at 50k</td>
+            </tr>
+            <tr>
+              <td><strong>Hostinger n8n VPS</strong></td>
+              <td>Unlimited runs (flat server)</td>
+              <td>VM 1 $4.99 (renews $9.99) · VM 2 $6.79 (renews $12.99)</td>
+              <td>24-month intro prepay &amp; Year-2+ renewal rate</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Deep-Dive Cost Guides</h2>
+      <div class="link-grid">
+        <a class="link-card" href="./make-vs-n8n-cost/">
+          <strong>Make vs n8n Cloud: Which Is Actually Cheaper? →</strong>
+          <span>Default 10,000 runs × 5 steps breakdown &amp; break-even math.</span>
+        </a>
+        <a class="link-card" href="./self-host-n8n-cost/">
+          <strong>How Much Does Self-Hosting n8n Really Cost Over 2 Years? →</strong>
+          <span>Intro promo vs Year-2 VPS renewal rates side by side.</span>
+        </a>
+        <a class="link-card" href="./make-50k-operations-cost/">
+          <strong>Why 50,000 Make Credits Actually Costs the 80k Tier →</strong>
+          <span>Avoid paying for 30,000 unused Make credits every month.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>Why do Make and n8n charge differently?</h3>
+        <p>Make bills per credit (roughly 1 module action), so a 5-step workflow running 10,000 times uses ~50,000 credits. n8n Cloud bills per full workflow execution regardless of how many steps it has.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does self-hosted n8n have an execution limit?</h3>
+        <p>No. The self-hosted n8n Community Edition has no per-execution fee — you only pay for your VPS (e.g., Hostinger VM 1 at $4.99/mo intro, renewing at $9.99/mo).</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why show Year-2 pricing?</h3>
+        <p>Introductory VPS deals usually require a 24-month prepay and renew higher afterward. Showing both Year 1 and Year 2 gives you the honest break-even number.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>FlowBill · Prices verified Dec 2026</span>
+      <span>Disclosure: Some links on this page are affiliate links. If you sign up through them, we may earn a commission at no extra cost to you.</span>
+    </div>
+  </footer>
+  <script src="./assets/pricing.js"></script>
+</body>
+</html>

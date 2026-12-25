@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make vs n8n Cost at 10k Runs (2026 Real Math)</title>
+  <meta name="description" content="Compare Make.com Core plans against n8n Cloud and self-hosted VPS at 10,000 runs × 5 steps. Includes Year-2 renewal costs and polling schedule tax.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Make vs n8n Cost at 10k Runs (2026 Real Math)">
+  <meta property="og:description" content="Which is actually cheaper at 10k runs? Interactive Make vs n8n Cloud vs self-hosted VPS calculator.">
+  <meta property="og:image" content="../assets/og-image.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="../"><span class="brand-dot"></span>FlowBill</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../">Calculator</a>
+        <a class="active" href="./">Make vs n8n Cost</a>
+        <a href="../self-host-n8n-cost/">Self-Host n8n Cost</a>
+        <a href="../make-50k-operations-cost/">Make 50k Cost</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Make vs n8n · 2026 Comparison</span>
+      <h1>Make vs n8n Cloud: Which Is Actually Cheaper?</h1>
+      <p class="lead">At 10,000 runs × 5 steps (50,000 Make credits), Make jumps into its $72/mo Core 80k tier while n8n Cloud Pro sits at $50/mo and self-hosted n8n starts at $4.99/mo.</p>
+    </section>
+
+    <section class="calc-shell" data-automation-calculator data-root="../" data-default-runs="10000" data-default-steps="5"></section>
+
+    <section class="content-section">
+      <h2>Break-Even Benchmarks</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Workload Profile</th>
+              <th>Make Core (Annual)</th>
+              <th>n8n Cloud (Annual)</th>
+              <th>Self-Host n8n VPS (Yr 1 / Yr 2)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2,000 runs × 4 steps (8k credits)</td>
+              <td><strong>$12/mo</strong> (Core 10k)</td>
+              <td>$20/mo (Starter 2.5k)</td>
+              <td><strong>$4.99</strong> / $9.99/mo (VM 1)</td>
+            </tr>
+            <tr>
+              <td>10,000 runs × 5 steps (50k credits)</td>
+              <td>$72/mo (Core 80k)</td>
+              <td>$50/mo (Pro 10k)</td>
+              <td><strong>$4.99</strong> / $9.99/mo (VM 1)</td>
+            </tr>
+            <tr>
+              <td>25,000 runs × 8 steps (200k credits)</td>
+              <td>$246/mo (Core 300k)</td>
+              <td>$120/mo (Pro 50k)</td>
+              <td><strong>$6.79</strong> / $12.99/mo (VM 2)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>FlowBill · Prices verified Dec 2026</span>
+      <span>Disclosure: Some links on this page are affiliate links. If you sign up through them, we may earn a commission at no extra cost to you.</span>
+    </div>
+  </footer>
+  <script src="../assets/pricing.js"></script>
+</body>
+</html>

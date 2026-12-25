@@ -1,0 +1,20 @@
+{
+  "make": {
+    "name": "Make",
+    "url": "https://www.make.com/",
+    "cta": "Try Make Free",
+    "status": "placeholder"
+  },
+  "n8n": {
+    "name": "n8n Cloud",
+    "url": "https://n8n.io/",
+    "cta": "Start n8n Cloud Trial",
+    "status": "placeholder"
+  },
+  "hostinger": {
+    "name": "Hostinger VPS",
+    "url": "https://www.hostinger.com/vps-hosting",
+    "cta": "Deploy n8n on Hostinger VPS",
+    "status": "placeholder"
+  }
+}
